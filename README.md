@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AgentWala 🤖
+
+**AI Agents for Indian Businesses** · Setup once. Run forever.
+
+## Tech Stack
+- **Framework:** Next.js 15 (App Router)
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Forms:** React Hook Form + Zod
+- **Email:** Resend API
+- **Deployment:** Vercel
 
 ## Getting Started
 
-First, run the development server:
-
+### 1. Install dependencies
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Configure environment variables
+Copy `.env.local` and fill in your Resend API key:
+```env
+RESEND_API_KEY=re_your_key_here
+NEXT_PUBLIC_SITE_URL=https://agentwala.vercel.app
+```
+Get a Resend API key at [resend.com](https://resend.com)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Run the dev server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Deployment (Vercel)
 
-## Learn More
+1. Push to GitHub
+2. Import repo in Vercel
+3. Add env vars: `RESEND_API_KEY` and `NEXT_PUBLIC_SITE_URL`
+4. Deploy ✅
 
-To learn more about Next.js, take a look at the following resources:
+## Site Sections
+1. Navbar — sticky with hamburger mobile menu
+2. Hero — animated WhatsApp demo + trust badges
+3. How It Works — 3-step process
+4. 20 AI Agents Menu — filterable with pricing
+5. Pricing — tiers + 20% bundle deal
+6. Why AgentWala — 6 differentiators
+7. Testimonials — 3 client stories
+8. FAQ — accordion with 8 Q&As
+9. Contact Form — with Zod validation + email via Resend
+10. Footer — 4-column with links
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact Form Email Setup
+The `/api/contact` route:
+- Sends owner notification email to `suhasgs834@gmail.com`
+- Sends auto-reply confirmation to the lead
+- Works without Resend key (console-logs in dev mode)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contact
+- **Phone:** +91 63616 64210
+- **Email:** suhasgs834@gmail.com
+- **WhatsApp:** [wa.me/916361664210](https://wa.me/916361664210)
