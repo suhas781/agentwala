@@ -35,7 +35,7 @@ export async function POST(req: NextRequest) {
       },
       body: JSON.stringify({
         from: "AgentWala Leads <leads@agentwala.in>",
-        to: ["suhasgs834@gmail.com"],
+        to: ["agentwala1@gmail.com"],
         subject: `🔥 New Lead — ${data.name} interested in ${data.agentInterest}`,
         html: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 24px; border-radius: 16px;">
@@ -43,13 +43,13 @@ export async function POST(req: NextRequest) {
             <p style="color: #64748b; margin-bottom: 24px; font-size: 14px;">Reply to this lead ASAP!</p>
             <table style="width: 100%; border-collapse: collapse;">
               ${[
-                ["Name", data.name],
-                ["Phone", data.phone],
-                ["Email", data.email],
-                ["Business Type", data.businessType],
-                ["Agent Interest", data.agentInterest],
-                ["Message", data.message || "—"],
-              ].map(([label, value]) => `
+            ["Name", data.name],
+            ["Phone", data.phone],
+            ["Email", data.email],
+            ["Business Type", data.businessType],
+            ["Agent Interest", data.agentInterest],
+            ["Message", data.message || "—"],
+          ].map(([label, value]) => `
                 <tr style="border-bottom: 1px solid #e2e8f0;">
                   <td style="padding: 10px 12px; font-weight: bold; color: #475569; font-size: 14px; white-space: nowrap;">${label}</td>
                   <td style="padding: 10px 12px; color: #0f172a; font-size: 14px;">${value}</td>
@@ -101,7 +101,7 @@ export async function POST(req: NextRequest) {
               </div>
             </div>
             <p style="text-align: center; color: #94a3b8; font-size: 13px; margin-top: 20px;">
-              Team AgentWala · +91 63616 64210 · suhasgs834@gmail.com
+              Team AgentWala · +91 63616 64210 · agentwala1@gmail.com
             </p>
           </div>
         `,
