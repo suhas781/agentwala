@@ -34,8 +34,8 @@ export async function POST(req: NextRequest) {
         Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        from: "AgentWala Leads <leads@agentwala.in>",
-        to: ["suhasgs834@gmail.com"],
+        from: "AgentWala Leads <onboarding@resend.dev>",
+        to: ["agentwala1@gmail.com"],
         subject: `🔥 New Lead — ${data.name} interested in ${data.agentInterest}`,
         html: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #f8fafc; padding: 24px; border-radius: 16px;">
@@ -75,7 +75,7 @@ export async function POST(req: NextRequest) {
         Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        from: "AgentWala <hello@agentwala.in>",
+        from: "AgentWala <onboarding@resend.dev>",
         to: [data.email],
         subject: "Thanks for reaching out to AgentWala! 🤖",
         html: `
