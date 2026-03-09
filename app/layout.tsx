@@ -43,7 +43,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className="scroll-smooth">
+    <html lang="en-IN" className="scroll-smooth" suppressHydrationWarning>
       <body className={`${inter.variable} ${nunito.variable} antialiased`}>
         <ThemeProvider>{children}</ThemeProvider>
       </body>
