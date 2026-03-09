@@ -131,7 +131,7 @@ export default function ContactForm() {
           <motion.div initial={{ opacity: 0, x: 30 }} animate={inView ? { opacity: 1, x: 0 } : {}} transition={{ duration: 0.6, delay: 0.35 }} className="lg:col-span-2 flex flex-col gap-4">
             {[
               { icon: <Phone className="w-5 h-5" style={{ color: "var(--primary)" }} />, label: "Call / WhatsApp", value: "+91 63616 64210", href: "tel:+916361664210" },
-              { icon: <Mail className="w-5 h-5" style={{ color: "var(--secondary)" }} />, label: "Email", value: "agentwala1@gmail.com", href: "mailto:agentwala1@gmail.com" },
+              { icon: <Mail className="w-5 h-5" style={{ color: "var(--secondary)" }} />, label: "Email", value: "suhasgs834@gmail.com", href: "mailto:suhasgs834@gmail.com" },
               { icon: <Clock className="w-5 h-5" style={{ color: "var(--accent)" }} />, label: "Response Time", value: "We reply within 2 hours on WhatsApp", href: null },
             ].map((item, i) => (
               <div key={i} className="rounded-2xl p-5 border" style={{ background: "var(--bg)", borderColor: "var(--border)" }}>

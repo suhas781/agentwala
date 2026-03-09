@@ -60,8 +60,8 @@ export default function Footer() {
               <a href="tel:+916361664210" className="flex items-start gap-2 text-sm hover:text-white transition-colors" style={{ color: "#64748b" }}>
                 <Phone className="w-4 h-4 mt-0.5 text-indigo-400 shrink-0" />+91 63616 64210
               </a>
-              <a href="mailto:agentwala1@gmail.com" className="flex items-start gap-2 text-sm hover:text-white transition-colors" style={{ color: "#64748b" }}>
-                <Mail className="w-4 h-4 mt-0.5 text-indigo-400 shrink-0" />agentwala1@gmail.com
+              <a href="mailto:suhasgs834@gmail.com" className="flex items-start gap-2 text-sm hover:text-white transition-colors" style={{ color: "#64748b" }}>
+                <Mail className="w-4 h-4 mt-0.5 text-indigo-400 shrink-0" />suhasgs834@gmail.com
               </a>
             </div>
           </div>

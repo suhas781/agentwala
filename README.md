@@ -53,11 +53,11 @@ Open [http://localhost:3000](http://localhost:3000)
 
 ## Contact Form Email Setup
 The `/api/contact` route:
-- Sends owner notification email to `agentwala1@gmail.com`
+- Sends owner notification email to `suhasgs834@gmail.com`
 - Sends auto-reply confirmation to the lead
 - Works without Resend key (console-logs in dev mode)
 
 ## Contact
 - **Phone:** +91 63616 64210
-- **Email:** agentwala1@gmail.com
+- **Email:** suhasgs834@gmail.com
 - **WhatsApp:** [wa.me/916361664210](https://wa.me/916361664210)
